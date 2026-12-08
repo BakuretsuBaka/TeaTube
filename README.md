@@ -27,6 +27,14 @@ Platforms, roughly in planned order: YouTube and Twitch (already in CoffeeFlix),
 
 Not planned: comments, posting, chat or messaging; movie/series catalogues (that's TeaWii); music, radio, podcasts, books or games. No extra server or computer is needed.
 
+## Plan
+
+- [ROADMAP.md](ROADMAP.md): phases and acceptance gates
+- [SHARED_ENGINEERING.md](SHARED_ENGINEERING.md): engineering rules shared with TeaWii
+- [CLAUDE.md](CLAUDE.md) and [FIRST_SESSION.md](FIRST_SESSION.md): instructions for the development sessions
+
+These documents call the two apps "Cinema" (TeaWii) and "Community Video" (TeaTube). They are a starting plan, not a finished audit: each phase is checked against the real code before it begins.
+
 ## Status
 
 Not started. TeaWii is being developed first; TeaTube will start from the then-current CoffeeFlix code once TeaWii has proven out the playback side.
