@@ -1,3 +1,5 @@
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-bakubaka-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/bakubaka)
+
 <div align="center">
 
 <img src=".github/assets/teatube-icon.png" alt="TeaTube icon (provisional)" width="140">
